@@ -1,4 +1,4 @@
-# Rapyder AI/ML SA Toolkit
+# AI/ML SA Toolkit
 
 `sa-orchestrator` coordinates 25 specialist Codex skills for presales, AI/ML engineering, delivery, and SA leadership. You can also invoke each specialist directly.
 
