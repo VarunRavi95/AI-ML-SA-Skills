@@ -1,0 +1,152 @@
+[
+  {
+    "name": "sa-orchestrator",
+    "priority": "P0",
+    "description": "Orchestrate Rapyder AI/ML solutions architecture work across the installed SA toolkit. Use for multi-step presales, scope changes, architecture-to-SoW, technical research, demos, production readiness, and SA leadership workflows, or when explicitly asked to route work through the master SA skill. Select only necessary specialist skills, preserve approvals, and reconcile deliverables. Not needed for unrelated or simple standalone questions.",
+    "example": "Use $sa-orchestrator PLAN to route a self-hosted inference platform from sizing through release validation."
+  },
+  {
+    "name": "aws-solution-discovery",
+    "priority": "P0",
+    "description": "Draft a <=150-word problem statement, confirm cloud, obtain AWS service shortlist approval, then research verified AWS Machine Learning Blog posts.",
+    "example": "Use $aws-solution-discovery on these meeting notes; start discovery."
+  },
+  {
+    "name": "sa-meeting-processor",
+    "priority": "P0",
+    "description": "Extract requirements, decisions, changes and action items from customer meeting notes, transcripts or emails.",
+    "example": "Use $sa-meeting-processor to compare the latest call against the approved scope."
+  },
+  {
+    "name": "aws-technical-validation",
+    "priority": "P0",
+    "description": "Verify current AWS service capabilities, regions, quotas, model support, integrations and feasibility before commitment.",
+    "example": "Use $aws-technical-validation to confirm the MCP authentication path in Mumbai."
+  },
+  {
+    "name": "aws-architecture-design",
+    "priority": "P0",
+    "description": "Design AWS architectures and data flows from approved requirements, including security, resilience and operations.",
+    "example": "Use $aws-architecture-design on the approved requirements and provide an editable data-flow diagram."
+  },
+  {
+    "name": "aws-cost-estimation",
+    "priority": "P0",
+    "description": "Build traceable AWS workload sizing, calculator inputs, monthly cost models and sensitivity analysis.",
+    "example": "Use $aws-cost-estimation for 50 runs/month across Dev, UAT and Prod."
+  },
+  {
+    "name": "sa-solution-narrative",
+    "priority": "P0",
+    "description": "Write customer-facing business background, problem statement, sequential solution and implementation overviews.",
+    "example": "Use $sa-solution-narrative to write the solution and implementation overviews."
+  },
+  {
+    "name": "sa-wbs-estimator",
+    "priority": "P0",
+    "description": "Create implementation-aligned WBS, person-day estimates, dependencies, resources and milestone gates.",
+    "example": "Use $sa-wbs-estimator for a four-week FDE engagement."
+  },
+  {
+    "name": "sa-acceptance-design",
+    "priority": "P0",
+    "description": "Create measurable success criteria, test cases and customer-run UAT for AI and cloud solutions.",
+    "example": "Use $sa-acceptance-design to turn this PoC scope into five measurable success criteria and UAT tests."
+  },
+  {
+    "name": "sa-sow-generator",
+    "priority": "P0",
+    "description": "Assemble a customer-ready SoW from approved architecture, scope, pricing, WBS and acceptance criteria.",
+    "example": "Use $sa-sow-generator to assemble the approved deliverables into the existing SoW template."
+  },
+  {
+    "name": "sa-proposal-reviewer",
+    "priority": "P0",
+    "description": "Independently audit proposal, diagrams, pricing, WBS and acceptance for stale scope and technical/commercial contradictions.",
+    "example": "Use $sa-proposal-reviewer to find stale Bedrock references after switching generation to Quick."
+  },
+  {
+    "name": "genai-architecture-design",
+    "priority": "P1",
+    "description": "Design RAG, agentic AI, Text-to-SQL, multimodal and conversational AI systems with explicit quality and cost trade-offs.",
+    "example": "Use $genai-architecture-design to design a document RAG assistant with ACL filtering."
+  },
+  {
+    "name": "agent-harness-design",
+    "priority": "P1",
+    "description": "Design production-grade agent harnesses with identity, permissions, approvals, memory, reliability, evaluation and governance.",
+    "example": "Use $agent-harness-design to review a multi-tenant internal agent platform."
+  },
+  {
+    "name": "llm-inference-sizing",
+    "priority": "P1",
+    "description": "Estimate LLM inference GPU memory, KV cache, token throughput, concurrency and economics with explicit benchmark limits.",
+    "example": "Use $llm-inference-sizing for an on-prem 32B model with 8k context and concurrent users."
+  },
+  {
+    "name": "mlops-architecture-design",
+    "priority": "P1",
+    "description": "Design reproducible ML training, deployment, monitoring, model registry and governance workflows.",
+    "example": "Use $mlops-architecture-design for a model training and deployment PoC."
+  },
+  {
+    "name": "ai-evaluation-engineering",
+    "priority": "P1",
+    "description": "Build reproducible AI evaluation datasets, rubrics, regression tests and safety/performance benchmarks.",
+    "example": "Use $ai-evaluation-engineering to design a RAG and tool-use regression suite."
+  },
+  {
+    "name": "sa-demo-builder",
+    "priority": "P1",
+    "description": "Build a reproducible customer demo with minimal scope, safe deployment, clear story and cost controls.",
+    "example": "Use $sa-demo-builder to scaffold a demo for this approved agent workflow."
+  },
+  {
+    "name": "ai-research-to-poc",
+    "priority": "P1",
+    "description": "Translate research papers and emerging AI techniques into reproducible benchmarks, PoCs and customer opportunities.",
+    "example": "Use $ai-research-to-poc to turn this inference optimization paper into a benchmark."
+  },
+  {
+    "name": "sa-accelerator-packaging",
+    "priority": "P1",
+    "description": "Package validated demos and PoCs as reusable, documented, deployable SA accelerators.",
+    "example": "Use $sa-accelerator-packaging to turn the tested PoC into a reusable internal accelerator."
+  },
+  {
+    "name": "sa-opportunity-qualification",
+    "priority": "P2",
+    "description": "Qualify AI/ML opportunities by business value, technical feasibility, customer readiness and path to closure.",
+    "example": "Use $sa-opportunity-qualification to evaluate whether to invest in a demo."
+  },
+  {
+    "name": "sa-poc-to-production",
+    "priority": "P2",
+    "description": "Plan PoC-to-production transition with hardening, operating model, production costs and verified value.",
+    "example": "Use $sa-poc-to-production to turn the accepted PoC into a production scope."
+  },
+  {
+    "name": "sa-delivery-handover",
+    "priority": "P2",
+    "description": "Create a delivery handover covering approved scope, design commitments, evidence, dependencies and unresolved risks.",
+    "example": "Use $sa-delivery-handover to prepare the delivery kickoff pack."
+  },
+  {
+    "name": "sa-weekly-pipeline-review",
+    "priority": "P2",
+    "description": "Review AI/ML SA pipeline, technical blockers, proposal/demo readiness, ownership and next actions.",
+    "example": "Use $sa-weekly-pipeline-review on the latest opportunity tracker."
+  },
+  {
+    "name": "sa-team-enablement",
+    "priority": "P2",
+    "description": "Design hands-on technical enablement, assessments and reusable learning milestones for AI/ML SAs.",
+    "example": "Use $sa-team-enablement to plan a team workshop on agent evaluation."
+  },
+  {
+    "name": "ai-strategy-and-business-case",
+    "priority": "P2",
+    "description": "Develop AI strategy, BRDs, leadership pitches, adoption roadmaps and evidence-based ROI models.",
+    "example": "Use $ai-strategy-and-business-case to draft a BRD for an internal agentic platform."
+  }
+]

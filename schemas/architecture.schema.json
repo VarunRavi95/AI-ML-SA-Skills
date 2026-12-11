@@ -1,0 +1,10 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SA architecture inventory",
+  "type": "object",
+  "required": ["components", "environments"],
+  "properties": {
+    "components": {"type": "array", "items": {"type": "object"}},
+    "environments": {"type": "array", "items": {"type": ["string", "object"]}}
+  }
+}

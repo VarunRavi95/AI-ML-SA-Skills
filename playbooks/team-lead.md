@@ -1,0 +1,2 @@
+# Team lead cadence
+Use $sa-weekly-pipeline-review weekly with current authorized tracker. Use $sa-proposal-reviewer at external release gates; $sa-opportunity-qualification for new opportunities; $sa-delivery-handover at transition; $sa-team-enablement for a timeboxed lab and peer review. Use $ai-strategy-and-business-case for leadership investment proposals. Track real agent usage, cost per successful outcome and verified value; mark missing metrics as unknown.

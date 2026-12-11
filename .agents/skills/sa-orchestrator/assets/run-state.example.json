@@ -1,0 +1,24 @@
+{
+  "format_version": "1.0",
+  "opportunity_id": "example-only",
+  "scope_version": "0.1-draft",
+  "mode": "AUTO",
+  "objective": "Replace with the requested deliverable",
+  "stages": [
+    {
+      "id": "S1",
+      "skill": "sa-meeting-processor",
+      "status": "pending",
+      "depends_on": [],
+      "input_paths": [],
+      "output_paths": [],
+      "evidence_refs": [],
+      "notes": ""
+    }
+  ],
+  "approvals": [],
+  "blockers": [],
+  "invalidated_artifacts": [],
+  "next_action": "",
+  "last_updated": null
+}

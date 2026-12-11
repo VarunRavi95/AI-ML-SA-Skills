@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SA opportunity context",
+  "type": "object",
+  "required": ["opportunity_id", "customer", "scope_version", "requirements", "decisions", "architecture", "workload", "pricing"],
+  "properties": {
+    "opportunity_id": {"type": "string", "minLength": 1},
+    "customer": {"type": "string"},
+    "scope_version": {"type": "string", "minLength": 1},
+    "region": {"type": ["string", "null"]},
+    "requirements": {"$ref": "requirements.schema.json"},
+    "decisions": {"type": "array", "items": {"type": "object"}},
+    "assumptions": {"type": "array"},
+    "exclusions": {"type": "array"},
+    "dependencies": {"type": "array"},
+    "architecture": {"$ref": "architecture.schema.json"},
+    "workload": {"$ref": "workload.schema.json"},
+    "pricing": {
+      "type": "object",
+      "required": ["currency", "items"],
+      "properties": {
+        "currency": {"type": "string"},
+        "as_of": {"type": ["string", "null"], "format": "date"},
+        "items": {"type": "array", "items": {"type": "object"}}
+      }
+    },
+    "wbs": {"type": "array"},
+    "acceptance_criteria": {"type": "array"},
+    "risks": {"type": "array"},
+    "sources": {"type": "array"},
+    "artifacts": {"type": "array"},
+    "change_log": {"type": "array"}
+  }
+}

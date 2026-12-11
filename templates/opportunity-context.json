@@ -1,0 +1,27 @@
+{
+  "opportunity_id": "example",
+  "customer": "TBD",
+  "scope_version": "0.1-draft",
+  "region": "TBD",
+  "requirements": [],
+  "decisions": [],
+  "assumptions": [],
+  "exclusions": [],
+  "dependencies": [],
+  "architecture": {
+    "components": [],
+    "environments": []
+  },
+  "workload": {},
+  "pricing": {
+    "currency": "TBD",
+    "as_of": null,
+    "items": []
+  },
+  "wbs": [],
+  "acceptance_criteria": [],
+  "risks": [],
+  "sources": [],
+  "artifacts": [],
+  "change_log": []
+}

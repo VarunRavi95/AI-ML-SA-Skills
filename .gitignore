@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+customer-workspaces/
+opportunity-context.json
+!/templates/opportunity-context.json
+sa-orchestrator-state.json
+skill-backups-*/
+*.backup-*/

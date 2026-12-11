@@ -1,0 +1,16 @@
+interface:
+  display_name: aws solution discovery
+  short_description: Draft a problem statement in 150 words or fewer from a raw business
+    or technical problem, rough notes, meeting transcripts, emails, requirements documents,
+    or readable attachments. Use when the user shares a problem to solve or continues
+    solution discovery. Confirm the cloud, propose AWS services for approval, and
+    recommend verified AWS Machine Learning Blog posts.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

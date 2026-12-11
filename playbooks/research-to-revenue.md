@@ -1,0 +1,2 @@
+# Research to revenue
+Use $ai-research-to-poc to formulate a hypothesis and benchmark; $llm-inference-sizing or $agent-harness-design as relevant; $ai-evaluation-engineering to define tests; $sa-demo-builder to implement safely; $sa-accelerator-packaging after evidence; $sa-team-enablement for team handoff. Record owner, milestone, measured results, cost, customer fit and opportunity. Do not count untested ideas as accelerators.
