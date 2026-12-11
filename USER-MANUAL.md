@@ -4,7 +4,7 @@
 
 ## 1. What this toolkit does
 
-This library combines the `sa-orchestrator` coordinator with 24 specialist skills for presales, technical engineering, delivery, and SA leadership. A skill defines when to use a workflow, its inputs, procedure, output and quality gate. It is not a separate autonomous agent, nor does it grant AWS, GitHub, email or customer-system access. The files are reusable across compatible surfaces; actual permissions and available tools are determined by your environment.
+This library combines the `sa-orchestrator` coordinator with 25 specialist skills for presales, technical engineering, delivery, and SA leadership. A skill defines when to use a workflow, its inputs, procedure, output and quality gate. It is not a separate autonomous agent, nor does it grant AWS, GitHub, email or customer-system access. The files are reusable across compatible surfaces; actual permissions and available tools are determined by your environment.
 
 Start with P0 to reduce recurring presales work, add P1 for engineering and research, and P2 for leadership. Installing all is possible, but explicit invocation keeps unrelated skills from adding context or work.
 
@@ -40,7 +40,7 @@ Python 3.9+ is needed for the validation and optional calculators; the instructi
 py -3 scripts\validate.py
 ```
 
-Expected output begins with `PASS: 25 skill manifests`. This check also covers routing and two calculator smoke tests.
+Expected output begins with `PASS: 26 skill manifests`. This check also covers routing and two calculator smoke tests.
 
 ### Step 3 — Install all or in phases
 
@@ -169,7 +169,7 @@ After approval:
 | `sa-sow-generator` | Assemble a customer-ready SoW from approved architecture, scope, pricing, WBS and acceptance criteria. | Use $sa-sow-generator to assemble the approved deliverables into the existing SoW template. |
 | `sa-proposal-reviewer` | Independently audit proposal, diagrams, pricing, WBS and acceptance for stale scope and technical/commercial contradictions. | Use $sa-proposal-reviewer to find stale Bedrock references after switching generation to Quick. |
 
-### P1 — Technical engineering (8)
+### P1 — Technical engineering (9)
 
 | Skill | Use when / output | Example |
 |---|---|---|
@@ -178,6 +178,7 @@ After approval:
 | `llm-inference-sizing` | Estimate LLM inference GPU memory, KV cache, token throughput, concurrency and economics with explicit benchmark limits. | Use $llm-inference-sizing for an on-prem 32B model with 8k context and concurrent users. |
 | `mlops-architecture-design` | Design reproducible ML training, deployment, monitoring, model registry and governance workflows. | Use $mlops-architecture-design for a model training and deployment PoC. |
 | `ai-evaluation-engineering` | Build reproducible AI evaluation datasets, rubrics, regression tests and safety/performance benchmarks. | Use $ai-evaluation-engineering to design a RAG and tool-use regression suite. |
+| `create-architecture-diagram` | Create editable draw.io architecture diagrams and matching PNGs from an approved design. | Use $create-architecture-diagram on this approved AWS design with official AWS icons. Deliver one PNG per page. |
 | `sa-demo-builder` | Build a reproducible customer demo with minimal scope, safe deployment, clear story and cost controls. | Use $sa-demo-builder to scaffold a demo for this approved agent workflow. |
 | `ai-research-to-poc` | Translate research papers and emerging AI techniques into reproducible benchmarks, PoCs and customer opportunities. | Use $ai-research-to-poc to turn this inference optimization paper into a benchmark. |
 | `sa-accelerator-packaging` | Package validated demos and PoCs as reusable, documented, deployable SA accelerators. | Use $sa-accelerator-packaging to turn the tested PoC into a reusable internal accelerator. |

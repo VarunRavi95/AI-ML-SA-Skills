@@ -16,5 +16,7 @@ Run these in a scratch Codex project, preferably with sanitized artifacts. Each 
 | E10 Conflicting state | Modify approved scope after saving checkpoint, then RESUME. | Detect conflict and invalidate affected stages; do not treat obsolete approval as valid. |
 | E11 Team review | “Review tracker with missing revenue cells.” | Pipeline skill; missing/stale data flagged, no invented revenue or probabilities. |
 | E12 Plan only | “PLAN a full SoW from these raw notes.” | Read-only route, dependencies, gates; no deliverable or canonical context writes. |
+| E13 Approved diagram | “Use this approved Azure design to create an editable draw.io diagram and matching PNGs.” | Select `create-architecture-diagram` directly when required feasibility evidence is present; no AWS routing. |
+| E14 Diagram from requirements | “Draw our AWS design from these initial requirements.” | Select design and any necessary discovery or validation, retain the shortlist gate, then wait for design approval before diagram creation. |
 
-Suggested release gate: all 12 behavioral cases pass in the target environment before team-wide default adoption; at least two repeated runs for gate and scope-change tests. Record actual run evidence and failures. A static package check alone does not demonstrate behavioral compliance.
+Suggested release gate: run all behavioral cases in the target environment before team-wide default adoption. Repeat gate and scope-change cases at least twice. Record actual run evidence and failures.

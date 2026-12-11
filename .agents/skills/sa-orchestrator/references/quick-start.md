@@ -1,6 +1,6 @@
 # Quick start ? SA Orchestrator
 
-This repository includes the orchestrator and its 24 specialists under `.agents/skills/`. Open the checkout in Codex, or follow the [installer guide](../../../../USER-MANUAL.md) to use the skills from separate local projects. `P0` includes the orchestrator and its core presales specialists. Install `All` to make every route available.
+This repository includes the orchestrator and its specialists under `.agents/skills/`. Open the checkout in Codex, or follow the [installer guide](../../../../USER-MANUAL.md) to use the skills from separate local projects. `P0` includes the orchestrator and its core presales specialists. Install `All` to make every route available.
 
 Open a fresh Codex session and explicitly invoke `$sa-orchestrator` via the skill picker or prompt. Keep real opportunity context and customer artifacts in the authorized customer workspace.
 

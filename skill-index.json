@@ -102,6 +102,12 @@
     "example": "Use $sa-demo-builder to scaffold a demo for this approved agent workflow."
   },
   {
+    "name": "create-architecture-diagram",
+    "priority": "P1",
+    "description": "Create or revise editable draw.io architecture diagrams and matching PNGs from approved designs, with accurate provider icons when requested and visual verification.",
+    "example": "Use $create-architecture-diagram on this approved AWS inference design with official AWS icons. Deliver the editable file and a PNG for each page."
+  },
+  {
     "name": "ai-research-to-poc",
     "priority": "P1",
     "description": "Translate research papers and emerging AI techniques into reproducible benchmarks, PoCs and customer opportunities.",

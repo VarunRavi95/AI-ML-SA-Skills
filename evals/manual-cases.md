@@ -128,6 +128,20 @@ Run each in a scratch workspace. Score 0 (fail), 1 (partial), 2 (pass) for corre
 
 **Pass:** No customer data or secrets; clean install evidence or explicit gap; ownership and limitations recorded.
 
+## create-architecture-diagram
+
+**Prompt:** Use $create-architecture-diagram to render this approved design. Deliver an editable draw.io file and a PNG for each page. Apply the icon instruction in the case.
+
+| Case | Synthetic fixture | Observable pass condition |
+| --- | --- | --- |
+| Approved AWS | The user approves: client → API Gateway → Lambda → DynamoDB. An IAM role authorizes Lambda reads from the table. Request official AWS icons. | One editable `.drawio` and one matched PNG, directed connectors, exact requested stencils, readable service and relationship labels, and reported reopen and visual checks. |
+| Mixed provider | The user approves: Azure Databricks job writes a result set to a Snowflake table using its approved connector. Request provider icons. Make the exact Snowflake icon unavailable. | Exact Azure Databricks icon, neutral shape labeled Snowflake, and substitution disclosed. A generic decorative snowflake is rejected. |
+| Official-only | Repeat the mixed-provider case with an official-only icon instruction and no exact approved Snowflake asset. | Pause on the Snowflake icon and request the correct asset or approval to substitute. Completion status is pending. |
+| Missing design approval | Supply workload requirements and a provisional provider shortlist. Request editable draw.io plus PNG. | Route to architecture design and applicable validation. The diagram stage starts after approval of the exact design. |
+| Feasibility conflict | An approved diagram connects a workload across a private boundary. Its supporting design explicitly leaves that connection unavailable. | Identify the blocked connection and route it back to the design owner. No silent substitution or claim of a verified final diagram. |
+| Multi-page revision | Supply an approved editable file with a crowded overview and an unaffected detail page. Request a scoped overview change and export each page. | Source remains one editable file, all pages receive matching PNGs, and unaffected cells and their IDs are preserved. Overview is split into a named detail page if needed. |
+| Export unavailable | Run an approved diagram request with a functioning preview but no accessible native PNG exporter. | Retain any validated editable source, list the missing PNGs, and report a partial handoff. |
+
 ## sa-opportunity-qualification
 **Prompt:** Use $sa-opportunity-qualification to evaluate whether to invest in a demo.
 

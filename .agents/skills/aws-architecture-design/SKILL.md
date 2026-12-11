@@ -13,11 +13,11 @@ Use the latest approved opportunity context if accessible. If absent, work from 
 1. Map requirements to components; recommend one design and at most one meaningful alternative with cost/latency/quality and operational trade-offs.
 2. Describe request, ingestion, processing, persistence, retrieval and response paths; include error paths, retries/idempotency, environment boundaries and third-party integrations.
 3. Define identity, IAM, trust boundaries, network access, encryption, secrets, retention, monitoring, quotas and recovery. Calculate or mark unproven RPO/RTO and availability assumptions.
-4. Produce editable diagram source (Mermaid or draw.io if requested/available) with labeled arrows and trust boundaries. Keep diagram and component inventory synchronized. Distinguish planned from verified services.
+4. Maintain a component inventory and directed flow list with stable IDs, endpoints, protocols, trust boundaries, and feasibility evidence. If draw.io is requested, hand that specification and its approval evidence to `create-architecture-diagram` after the design is approved. Use Mermaid for other diagram deliverables when requested or when no format is specified, and keep it synchronized with the inventory.
 5. Identify PoC versus production responsibilities, unsupported features and decisions requiring approval.
 
 ## Deliverables
-HLD, diagram source, component inventory, architecture decisions, deployment assumptions, risk register.
+HLD, component and flow inventory, architecture decisions, deployment assumptions, and risk register. Include the requested diagram format through the applicable workflow when its prerequisites are met.
 
 ## Quality gate
 Every critical requirement mapped; no orphan component; failure/security paths explicit; feasibility caveats visible.

@@ -1,6 +1,6 @@
 # Rapyder AI/ML SA Toolkit
 
-`sa-orchestrator` coordinates 24 specialist Codex skills for presales, AI/ML engineering, delivery, and SA leadership. You can also invoke each specialist directly.
+`sa-orchestrator` coordinates 25 specialist Codex skills for presales, AI/ML engineering, delivery, and SA leadership. You can also invoke each specialist directly.
 
 ## Start here
 
@@ -53,6 +53,7 @@ The installer skips existing copies by default. Open a new Codex session after i
 | [`sa-weekly-pipeline-review`](.agents/skills/sa-weekly-pipeline-review/SKILL.md) | Summarizes opportunity status, readiness, blockers, owners, and next actions from the available evidence. | `$sa-weekly-pipeline-review` Review this week's opportunity tracker. Prioritize proposal blockers and list each next action with its owner. |
 | [`sa-team-enablement`](.agents/skills/sa-team-enablement/SKILL.md) | Designs workshops, practical labs, and assessments around SA skill gaps. | `$sa-team-enablement` Plan a two-hour workshop on agent evaluation with a practical lab, assessment rubric, and follow-up exercise. |
 | [`ai-strategy-and-business-case`](.agents/skills/ai-strategy-and-business-case/SKILL.md) | Builds AI roadmaps, BRDs, leadership pitches, and ROI models with explicit assumptions and evidence. | `$ai-strategy-and-business-case` Draft an investment case for an internal agent platform. Compare options, show ROI assumptions, and define success measures. |
+| [`create-architecture-diagram`](.agents/skills/create-architecture-diagram/SKILL.md) | Turns an approved architecture into editable draw.io source and readable PNGs. Uses exact provider icons when requested and checks every exported page. | `$create-architecture-diagram` Diagram this approved AWS inference design using official AWS icons. Deliver the editable source and a PNG for every page. |
 
 ## Repository guide
 

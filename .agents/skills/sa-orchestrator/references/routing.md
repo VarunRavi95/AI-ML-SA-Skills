@@ -1,6 +1,6 @@
 # Routing catalogue
 
-The 24 specialist names below match Rapyder AI/ML SA Toolkit v0.1.0. These are routing hints, not substitutes for reading the installed specialist. Load only selected instructions. `→` means dependency order; `+` means related steps (parallel only if independent and supported). A missing prerequisite may be satisfied by current, verified artifacts instead of rerunning its skill. Preserve all specialist gates. A full workflow can span turns.
+These routing hints map requests to the toolkit's specialists. Load the instructions for the selected skills. `→` means dependency order; `+` means related steps (parallel only if independent and supported). A missing prerequisite may be satisfied by current, verified artifacts instead of rerunning its skill. Preserve all specialist gates. A full workflow can span turns.
 
 ## Common routes
 
@@ -9,7 +9,8 @@ The 24 specialist names below match Rapyder AI/ML SA Toolkit v0.1.0. These are r
 | Meeting notes, transcript, feedback | `sa-meeting-processor` | If new discovery requested, add discovery; if scope change, use change route below. |
 | New AWS discovery | `sa-meeting-processor` (if raw notes need processing) → `aws-solution-discovery` | `sa-opportunity-qualification` if opportunity readiness is requested; confirm cloud and shortlist approval per discovery skill. |
 | Feature feasibility / AWS service comparison | `aws-technical-validation` | Architecture or cost skill only if requested/needed; mark unsupported or unverified. |
-| HLD / LLD / architecture diagram | `aws-technical-validation` (for unresolved claims) → `aws-architecture-design` | Add applicable GenAI, harness, ML, inference specialists before final design; use approved design inputs or mark draft. No AWS-specific design forced on non-AWS. |
+| HLD / LLD design | `aws-technical-validation` (for unresolved AWS claims) → `aws-architecture-design` for AWS | Select applicable domain design and validation skills for non-AWS. Use approved design inputs or mark the design draft. |
+| Editable draw.io architecture diagram and PNGs | `create-architecture-diagram` with an approved design | For requirements only or a proposed design, route to the applicable design and validation skills first. Wait until the exact design is approved before drawing. For a conflicting or unsupported flow, return the issue to the design owner. |
 | RAG, agents, Text-to-SQL, voice, multimodal design | `genai-architecture-design` | `agent-harness-design` for production agents, `ai-evaluation-engineering` for acceptance, AWS validation/design for AWS deployment. |
 | Production agentic platform | `agent-harness-design` + `genai-architecture-design` | `ai-evaluation-engineering`, `ai-strategy-and-business-case`, `aws-architecture-design` or `aws-cost-estimation` only for requested deliverables. |
 | GPU / LLM inference sizing | `llm-inference-sizing` | `aws-cost-estimation` for AWS cost; `ai-evaluation-engineering` for benchmark; non-AWS cost based on relevant verified vendor rates, not AWS proxy. |
@@ -49,6 +50,7 @@ When a file cannot be loaded, do not masquerade as the skill. Use a safe generic
 | `sa-meeting-processor` | Extract decisions, requirements, dependencies and changes. |
 | `aws-technical-validation` | Verify region, service, integration, quota and capability evidence. |
 | `aws-architecture-design` | AWS design, data flow, trust boundaries and recovery. |
+| `create-architecture-diagram` | Editable draw.io source and native PNG exports from an approved architecture. |
 | `aws-cost-estimation` | Workload and unit economics, official prices and calculator inputs. |
 | `sa-solution-narrative` | Customer-facing solution and implementation story. |
 | `sa-wbs-estimator` | Tasks, effort, dependencies and milestones. |
