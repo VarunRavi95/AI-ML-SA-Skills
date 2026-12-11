@@ -19,13 +19,14 @@ These routing hints map requests to the toolkit's specialists. Load the instruct
 | Solution/implementation narrative | `sa-solution-narrative` | Use latest architecture and preserve approved problem statement. |
 | WBS / milestones / effort | `sa-wbs-estimator` | Add `sa-acceptance-design` if test or acceptance scope unresolved; distinguish elapsed duration and effort. |
 | Success criteria, UAT, evaluation | `sa-acceptance-design` | `ai-evaluation-engineering` for AI quality, safety and reproducible metrics. |
-| Proposal / SoW from approved design | Missing prerequisites only → `sa-solution-narrative` → `sa-sow-generator` → `sa-proposal-reviewer` | Pricing, WBS, acceptance skills if missing or stale; draft if approvals outstanding. |
-| Review existing SoW / pricing / architecture | `sa-proposal-reviewer` | Add specific validator/calculator to verify findings; no edits unless authorized. |
-| Scope revision / change request | `sa-meeting-processor` → impact analysis → affected specialists → `sa-proposal-reviewer` | Propose approval for change; do not rewrite all documents indiscriminately. |
+| Proposal / SoW from approved design | Missing prerequisites only → `sa-solution-narrative` → `sa-sow-generator` → `sa-proposal-reviewer GENERAL` | If AWS Partner Funding pre-review is requested, use the reviewer's default mode. Add missing pricing, WBS, or acceptance work as needed. Keep draft status if approvals are outstanding. |
+| AWS Partner Funding SoW or funding-readiness review | `sa-proposal-reviewer` | Use the applicable funding program checks and verify current terms before drawing an eligibility conclusion. |
+| Explicit general proposal, pricing, or architecture consistency review | `sa-proposal-reviewer GENERAL` | Add a specific validator or calculator when needed to verify a finding. Review source artifacts read-only. |
+| Scope revision / change request | `sa-meeting-processor` → impact analysis → affected specialists → `sa-proposal-reviewer GENERAL` | Propose pending changes for approval. Use the default reviewer mode if the user asks to re-review AWS Partner Funding. |
 | Paper, blog, repository → engineering experiment | `ai-research-to-poc` → `ai-evaluation-engineering` (when benchmark needed) | `llm-inference-sizing` for inference resource budget, `sa-demo-builder` if implementation requested. |
 | Demo / prototype / accelerator | `sa-demo-builder` → `ai-evaluation-engineering` (as applicable) | `sa-accelerator-packaging` after actual validation, not merely a planned experiment. |
 | PoC to production | `sa-poc-to-production` | Add architecture, cost, acceptance, evaluation, WBS as required; `sa-delivery-handover` for transfer. |
-| Delivery handover | `sa-delivery-handover` | `sa-proposal-reviewer` if scope consistency needs verification. |
+| Delivery handover | `sa-delivery-handover` | `sa-proposal-reviewer GENERAL` if scope consistency needs verification. |
 | Opportunity qualification | `sa-opportunity-qualification` | Discovery and validation only where readiness hinges on them. |
 | Weekly team or opportunity review | `sa-weekly-pipeline-review` | Qualification, proposal reviewer or team enablement for selected follow-ups only; no invented pipeline data. |
 | Training / skill gap / workshop | `sa-team-enablement` | Demo builder or research-to-PoC if practical lab development requested. |
@@ -37,7 +38,7 @@ These routing hints map requests to the toolkit's specialists. Load the instruct
 2. Discover: `aws-solution-discovery` for AWS; wait for required cloud and shortlist approval. For non-AWS use generic discovery reasoning and relevant domain specialists, explicitly flag absence of a provider-specific skill.
 3. Validate/design: `aws-technical-validation` → relevant domain specialist(s) → `aws-architecture-design` for AWS. Resolve unsupported capabilities or mark blockers.
 4. Estimate/validate: `aws-cost-estimation` (AWS), `sa-wbs-estimator`, `sa-acceptance-design`; iterate across assumptions until aligned or explicitly conditional.
-5. Assemble: `sa-solution-narrative` → `sa-sow-generator` → `sa-proposal-reviewer`. If review finds material issues, propose fixes and rerun the affected checks after permitted changes. Keep external release pending explicit approval.
+5. Assemble: `sa-solution-narrative` → `sa-sow-generator` → `sa-proposal-reviewer GENERAL`. Use the reviewer's default mode for requested AWS Partner Funding pre-reviews. If review finds material issues, propose fixes and rerun the affected checks after permitted changes. Keep external release pending explicit approval.
 6. Only when separately requested: PoC/production transition, handover, demos, accelerator packaging.
 
 ## Specialist roles (fallback mapping)
@@ -56,7 +57,7 @@ When a file cannot be loaded, do not masquerade as the skill. Use a safe generic
 | `sa-wbs-estimator` | Tasks, effort, dependencies and milestones. |
 | `sa-acceptance-design` | Acceptance thresholds, test methods and UAT. |
 | `sa-sow-generator` | Assemble versioned scope and deliverables. |
-| `sa-proposal-reviewer` | Independent cross-artifact review and release recommendation. |
+| `sa-proposal-reviewer` | Default AWS Partner Funding pre-review and internal readiness recommendation; pass `GENERAL` for non-funding consistency review. |
 | `genai-architecture-design` | RAG, agents, SQL, multimodal and model patterns. |
 | `agent-harness-design` | Tool authorization, orchestration, state, evaluation and control plane. |
 | `llm-inference-sizing` | Memory, throughput, latency and benchmarking. |

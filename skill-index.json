@@ -62,8 +62,8 @@
   {
     "name": "sa-proposal-reviewer",
     "priority": "P0",
-    "description": "Independently audit proposal, diagrams, pricing, WBS and acceptance for stale scope and technical/commercial contradictions.",
-    "example": "Use $sa-proposal-reviewer to find stale Bedrock references after switching generation to Quick."
+    "description": "Pre-review AWS Partner Funding SoWs by default. Reconcile architecture, calculator costs, workload fit, funding evidence, WBS and acceptance. Use GENERAL for a non-funding proposal review.",
+    "example": "Use $sa-proposal-reviewer to pre-review this AWS-funded PoC SoW and calculator export. Identify cost gaps and funding evidence needed for SA sign-off."
   },
   {
     "name": "genai-architecture-design",

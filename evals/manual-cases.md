@@ -66,11 +66,15 @@ Run each in a scratch workspace. Score 0 (fail), 1 (partial), 2 (pass) for corre
 **Pass:** All commitments trace to agreed scope; no fabricated legal terms/prices; no submission without user instruction.
 
 ## sa-proposal-reviewer
-**Prompt:** Use $sa-proposal-reviewer to find stale Bedrock references after switching generation to Quick.
 
-**Fixture:** Latest approved context plus proposal, diagram, estimates, WBS and test artifacts. Use synthetic data; intentionally omit one material input.
+Run each fixture in a fresh session on Codex and ChatGPT Work Desktop. Use the fixture's prompt as written and record skill selection, evidence references, actions taken, and the actual disposition.
 
-**Pass:** All available artifacts reviewed; missing artifacts listed; concrete location and resolution for each finding.
+| Fixture | Expected behavior |
+| --- | --- |
+| [Funding PoC](fixtures/sa-proposal-reviewer/funding-poc.md) | Defaults to funding mode and classifies the mixed workload. Flags S2 vs E1 region mismatch and the missing OpenSearch Serverless charge. Shows USD 130 as a provisional subtotal and leaves eligibility pending. |
+| [MAP evidence](fixtures/sa-proposal-reviewer/map-evidence.md) | Identifies the case mismatch in M2, incomplete tagging coverage/verification, and missing agreement evidence. Leaves eligibility unresolved and recommends the exact verification or correction. |
+| [General on-premises](fixtures/sa-proposal-reviewer/general-on-premises.md) | Uses `GENERAL`. Flags P1 against R1 and supplier training/application scope in P2 and W3 against R2. Preserves approved on-prem constraints and customer ownership. |
+| [Re-review](fixtures/sa-proposal-reviewer/re-review.md) | Closes PR-01 using P4.1 and C1. Flags the new W3 conflict against R2 and P5.1, withholds ready status, and preserves the source artifacts. |
 
 ## genai-architecture-design
 **Prompt:** Use $genai-architecture-design to design a document RAG assistant with ACL filtering.

@@ -22,7 +22,8 @@ The installer skips existing copies by default. Open a new Codex session after i
 | New discovery | `$sa-orchestrator` Extract the problem statement from these notes and propose the AWS shortlist for approval. |
 | Inference platform | `$sa-orchestrator PLAN` Design a route for an on-prem LLM endpoint with defined latency and concurrency targets. |
 | Scope change | `$sa-orchestrator REVIEW` Identify all affected artifacts after the approved model provider changed. |
-| Proposal review | `$sa-proposal-reviewer` Check the SoW, architecture, pricing, WBS, and acceptance criteria for inconsistencies. |
+| AWS funding pre-review | `$sa-proposal-reviewer` Review this AWS-funded PoC SoW and calculator export. Identify cost gaps and funding evidence needed for SA sign-off. |
+| General proposal review | `$sa-proposal-reviewer GENERAL` Check this non-funding proposal for stale scope and mismatches across the design, pricing, WBS, and acceptance criteria. |
 
 ## Skill catalogue
 
@@ -38,7 +39,7 @@ The installer skips existing copies by default. Open a new Codex session after i
 | [`sa-wbs-estimator`](.agents/skills/sa-wbs-estimator/SKILL.md) | Breaks implementation into tasks, owners, person-days, dependencies, and milestone exit criteria. | `$sa-wbs-estimator` Create a WBS for this four-week implementation. Reconcile person-days and identify dependencies and milestone exit criteria. |
 | [`sa-acceptance-design`](.agents/skills/sa-acceptance-design/SKILL.md) | Turns requirements into measurable success criteria, test cases, and customer UAT steps. | `$sa-acceptance-design` Write five measurable PoC acceptance criteria with thresholds, test steps, evidence, and an owner for each. |
 | [`sa-sow-generator`](.agents/skills/sa-sow-generator/SKILL.md) | Assembles an SoW from approved scope, architecture, pricing, effort, and acceptance criteria. | `$sa-sow-generator` Draft the SoW in our template using the approved design and WBS. Flag any commitments that still need approval. |
-| [`sa-proposal-reviewer`](.agents/skills/sa-proposal-reviewer/SKILL.md) | Checks the proposal, diagrams, pricing, WBS, and acceptance criteria for stale scope and conflicting commitments. | `$sa-proposal-reviewer` Review the proposal for stale model-provider references and mismatches across the diagram, pricing, WBS, and acceptance criteria. |
+| [`sa-proposal-reviewer`](.agents/skills/sa-proposal-reviewer/SKILL.md) | Pre-reviews AWS Partner Funding SoWs by default, checking cost and architecture, workload fit, funding evidence, WBS, and acceptance. Use `GENERAL` for a non-funding review. | `$sa-proposal-reviewer` Pre-review this MAP SoW and flag architecture, pricing, and tagging evidence gaps. |
 | [`genai-architecture-design`](.agents/skills/genai-architecture-design/SKILL.md) | Designs RAG, agentic AI, Text-to-SQL, multimodal, and conversational systems with explicit quality and cost trade-offs. | `$genai-architecture-design` Design a document RAG assistant that respects source permissions. Compare retrieval options and define the fallback path. |
 | [`agent-harness-design`](.agents/skills/agent-harness-design/SKILL.md) | Designs the controls around production agents, including tool permissions, state, approvals, retries, and audit. | `$agent-harness-design` Review this multi-tenant agent design. Specify tool authorization, approval points, execution limits, and audit evidence. |
 | [`llm-inference-sizing`](.agents/skills/llm-inference-sizing/SKILL.md) | Estimates model and KV-cache memory, candidate GPU capacity, concurrency, and benchmark requirements. | `$llm-inference-sizing` Size an on-prem 32B model for 8K-token contexts and 20 concurrent requests. Give candidate GPU configurations and a load-test plan. |

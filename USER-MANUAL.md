@@ -167,7 +167,7 @@ After approval:
 | `sa-wbs-estimator` | Create implementation-aligned WBS, person-day estimates, dependencies, resources and milestone gates. | Use $sa-wbs-estimator for a four-week FDE engagement. |
 | `sa-acceptance-design` | Create measurable success criteria, test cases and customer-run UAT for AI and cloud solutions. | Use $sa-acceptance-design to turn this PoC scope into five measurable success criteria and UAT tests. |
 | `sa-sow-generator` | Assemble a customer-ready SoW from approved architecture, scope, pricing, WBS and acceptance criteria. | Use $sa-sow-generator to assemble the approved deliverables into the existing SoW template. |
-| `sa-proposal-reviewer` | Independently audit proposal, diagrams, pricing, WBS and acceptance for stale scope and technical/commercial contradictions. | Use $sa-proposal-reviewer to find stale Bedrock references after switching generation to Quick. |
+| `sa-proposal-reviewer` | Pre-review AWS Partner Funding SoWs by default. Use `GENERAL` for a non-funding proposal review. | Use $sa-proposal-reviewer to reconcile this AWS-funded PoC SoW with the calculator export. |
 
 ### P1 — Technical engineering (9)
 
@@ -201,12 +201,12 @@ After approval:
 1. Before/after discovery: use `$sa-meeting-processor`, then `$aws-solution-discovery` and `$sa-opportunity-qualification`. Confirm cloud, shortlist and material scope before proceeding. The discovery skill stops at its approval gate.
 2. Architecture: use `$aws-technical-validation` and `$aws-architecture-design`. Add only the relevant specialist skill (GenAI, harness, inference or MLOps).
 3. Commercials: use `$aws-cost-estimation`, `$sa-wbs-estimator` and `$sa-acceptance-design`. Provide the same workloads, components and environment counts. Review each estimate; don't confuse person-days and elapsed calendar time.
-4. Proposal: use `$sa-solution-narrative`, `$sa-sow-generator` and `$sa-proposal-reviewer`. Review findings and approve before sending. The skills do not send documents.
+4. Proposal: use `$sa-solution-narrative`, `$sa-sow-generator` and `$sa-proposal-reviewer GENERAL`. Use the reviewer's default mode for a requested AWS Partner Funding pre-review. Review findings and approve before sending.
 5. Handover: use `$sa-delivery-handover` and, after measured PoC evidence, `$sa-poc-to-production`.
 
 ### B. Customer change after SoW draft
 
-> Use $sa-meeting-processor to compare the latest change with the approved context. The customer now wants the existing primary generation service to be replaced with a different one. Identify all affected architecture components, pricing items, WBS tasks, success criteria and dependencies. Do not remove unrelated approved scope. Propose a context patch. After I approve, regenerate affected artifacts only and run $sa-proposal-reviewer.
+> Use $sa-meeting-processor to compare the latest change with the approved context. The customer now wants the existing primary generation service to be replaced with a different one. Identify all affected architecture components, pricing items, WBS tasks, success criteria and dependencies. Preserve unrelated approved scope. Propose a context patch. After I approve, regenerate affected artifacts only and run $sa-proposal-reviewer GENERAL.
 
 Check all documents, not just the SoW narrative. Preserve the old version for audit. Treat customer licensing/entitlement and authentication changes as material dependencies.
 
@@ -220,7 +220,7 @@ After approval, build with `$sa-demo-builder`; once tested, use `$sa-accelerator
 
 > Use $sa-weekly-pipeline-review on the current authorized opportunity tracker. Identify technical blockers, upcoming milestones, demo and SoW quality issues, owners and next actions. Separate confirmed revenue from estimated pipeline and targets. Give me three prioritised escalation decisions and identify one reusable engineering opportunity per suitable team member.
 
-Use `$sa-proposal-reviewer` for independent proposal QA and `$ai-strategy-and-business-case` for leadership decisions. See `playbooks/team-lead.md`.
+Use `$sa-proposal-reviewer GENERAL` for non-funding proposal QA and `$ai-strategy-and-business-case` for leadership decisions. See `playbooks/team-lead.md`.
 
 ## 7. Using the two bundled calculators
 
